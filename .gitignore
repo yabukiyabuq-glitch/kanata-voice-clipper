@@ -1,0 +1,4 @@
+cache/
+output/
+*.csv
+__pycache__/
